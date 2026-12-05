@@ -1,13 +1,15 @@
 # À toute
 
-Le bus 1 de Lausanne en direct et en 3D, avec les prochains départs, les trajets et les perturbations.
+Tous les transports de la région lausannoise en direct sur une carte 3D, centrée sur toi.
 
 **Ouvrir l’app : https://chrisnerv.github.io/a-toute/**
 
-- La carte 3D suit le vrai bus 1 entre Saint-François et Riponne. Sa position est estimée entre deux arrêts d’après l’horaire temps réel des tl.
-- Quand aucun bus 1 ne roule sur ce tronçon, un rejeu d’une course enregistrée prend le relais et reste signalé.
-- La lumière de la carte suit l’heure réelle à Lausanne : jour, aube, crépuscule et nuit.
+- L’app te localise et affiche bus, tram, métro, trains et bateaux qui roulent autour de toi. La pastille de chaque véhicule donne sa ligne et sa direction.
+- En bas, les arrêts les plus proches et leurs prochains départs, avec compte à rebours et retard.
+- Touche un véhicule ou un départ pour le suivre. Un bus suivi de près devient un trolleybus 3D.
+- Les positions sont estimées entre deux arrêts d’après les horaires temps réel, à la minute près. Une pastille claire signale une position d’après l’horaire théorique.
+- La lumière de la carte suit l’heure réelle à Lausanne.
 
 Ce dépôt ne contient que l’app publiée. Le code source est privé.
 
-Données : carte © Mapbox © OpenStreetMap, bâtiments © swisstopo, horaires Transport API (transport.opendata.ch), perturbations opentransportdata.swiss et CFF. App indépendante, sans lien avec les tl.
+Données : carte © Mapbox © OpenStreetMap, tracés des lignes de bus © contributeurs OpenStreetMap (ODbL), arrêts atlas, horaires et positions Transport API (transport.opendata.ch), perturbations opentransportdata.swiss et CFF. App indépendante, sans lien avec les tl.
