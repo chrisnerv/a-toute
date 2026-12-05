@@ -6,7 +6,7 @@ Tous les transports de la région lausannoise en direct sur une carte 3D, centr�
 
 - L’app te localise et affiche bus, tram, métro, trains et bateaux qui roulent autour de toi. La pastille de chaque véhicule donne sa ligne et sa direction.
 - En bas, les arrêts les plus proches et leurs prochains départs, avec compte à rebours et retard.
-- Touche un véhicule ou un départ pour le suivre. Un bus suivi de près devient un trolleybus 3D.
+- Zoome sur un quartier et les véhicules passent en 3D. Touche un véhicule ou un départ pour le suivre.
 - Les positions sont estimées entre deux arrêts d’après les horaires temps réel, à la minute près. Une pastille claire signale une position d’après l’horaire théorique.
 - La lumière de la carte suit l’heure réelle à Lausanne.
 
