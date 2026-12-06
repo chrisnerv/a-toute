@@ -459,17 +459,17 @@ dialog#settings::-webkit-scrollbar, .sheet-body::-webkit-scrollbar { display: no
 
 /* Verre : panneau, capsule de commandes et étiquettes laissent deviner la carte */
 #app {
-  --glass-bg: rgba(255,255,255,.52);
+  --glass-bg: rgba(255,255,255,.34);
   --glass-line: rgba(255,255,255,.7);
   --glass-ink: #17181c;
   --glass-muted: #4f525a;
-  --glass-fill: rgba(23,24,28,.06);
+  --glass-fill: rgba(23,24,28,.05);
   --chip-bg: rgba(255,255,255,.86);
   --glass-shadow: 0 10px 30px rgba(10,12,20,.16), inset 0 1px 0 rgba(255,255,255,.5);
 }
 /* De nuit, un verre clair et dépoli : il se détache de la carte noire */
 #app[data-light="night"] {
-  --glass-bg: rgba(150,158,180,.3);
+  --glass-bg: rgba(150,158,180,.2);
   --glass-line: rgba(255,255,255,.18);
   --glass-ink: #f4f5f8;
   --glass-muted: #c9ccd5;
@@ -479,13 +479,13 @@ dialog#settings::-webkit-scrollbar, .sheet-body::-webkit-scrollbar { display: no
 }
 .glass {
   background: var(--glass-bg); border: 1px solid var(--glass-line); box-shadow: var(--glass-shadow); color: var(--glass-ink);
-  -webkit-backdrop-filter: blur(20px) saturate(1.8); backdrop-filter: blur(20px) saturate(1.8);
+  -webkit-backdrop-filter: blur(24px) saturate(2); backdrop-filter: blur(24px) saturate(2);
 }
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   #app { --glass-bg: rgba(255,255,255,.94) }
   #app[data-light="night"] { --glass-bg: rgba(46,49,58,.94) }
 }
-#sheet.glass { --ink: var(--glass-ink); --muted: var(--glass-muted); --fill: var(--glass-fill); --paper: rgba(255,255,255,.4); --border: rgba(23,24,28,.08); --blush: var(--glass-fill) }
+#sheet.glass { --ink: var(--glass-ink); --muted: var(--glass-muted); --fill: var(--glass-fill); --paper: rgba(255,255,255,.3); --border: rgba(23,24,28,.08); --blush: var(--glass-fill) }
 #app[data-light="night"] #sheet.glass {
   --paper: rgba(255,255,255,.14); --border: rgba(255,255,255,.14); --hairline: rgba(255,255,255,.12); --text-2: #d6d9e0;
   --icon-soft: #8a8e99; --grip: rgba(255,255,255,.28); --late: #ff8a80; --on-time: #7fd39b; --accent-ink: #ff6b6f;
